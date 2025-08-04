@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ไอปับน้ำไม่ไหล</title>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffe6f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Itim', cursive;
+    }
+
+    .heart {
+      width: 150px;
+      height: 150px;
+      background-color: pink;
+      position: relative;
+      transform: rotate(-45deg);
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      width: 150px;
+      height: 150px;
+      background-color: pink;
+      border-radius: 50%;
+      position: absolute;
+    }
+
+    .heart::before {
+      top: -75px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 75px;
+      top: 0;
+    }
+
+    .heart:hover {
+      transform: scale(1.1) rotate(-45deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="heart" onclick="showMessage()"></div>
+
+  <script>
+    function showMessage() {
+      alert("ไอปับน้ำไม่ไหล กูอยากอาบน้ำ");
+    }
+  </script>
+</body>
+</html>
